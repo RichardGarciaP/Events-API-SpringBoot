@@ -1,0 +1,117 @@
+2026-03-23 21:57:17.132 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-23 21:57:17.159 INFO  c.gestion.eventos.api.ApiApplication - Starting ApiApplication using Java 21.0.9 with PID 29061 (/Users/richardgarcia/Documents/proyects/api-springboot/target/classes started by richardgarcia in /Users/richardgarcia/Documents/proyects/api-springboot)
+2026-03-23 21:57:17.159 DEBUG c.gestion.eventos.api.ApiApplication - Running with Spring Boot v3.5.6, Spring v6.2.11
+2026-03-23 21:57:17.160 INFO  c.gestion.eventos.api.ApiApplication - The following 1 profile is active: "dev"
+2026-03-23 21:57:17.603 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-23 21:57:17.652 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 40 ms. Found 5 JPA repository interfaces.
+2026-03-23 21:57:17.940 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-23 21:57:17.947 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-23 21:57:17.948 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-23 21:57:17.948 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-03-23 21:57:17.986 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-23 21:57:17.987 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 807 ms
+2026-03-23 21:57:18.060 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-23 21:57:18.083 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-03-23 21:57:18.096 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-23 21:57:18.216 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-23 21:57:18.229 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-23 21:57:19.667 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3eb0fd88
+2026-03-23 21:57:19.669 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-23 21:57:20.219 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.8
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-23 21:57:20.697 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-23 21:57:23.692 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-23 21:57:23.862 DEBUG c.g.e.a.s.j.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-03-23 21:57:23.925 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-23 21:57:24.279 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2026-03-23 21:57:24.345 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-23 21:57:24.712 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-23 21:57:24.721 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-23 21:57:24.728 INFO  c.gestion.eventos.api.ApiApplication - Started ApiApplication in 7.857 seconds (process running for 8.46)
+2026-03-23 21:57:26.223 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-03-23 21:57:26.223 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-03-23 21:57:39.452 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-23 21:57:41.469 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-23 21:57:41.477 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-23 21:57:41.479 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-23 21:57:42.408 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-23 21:57:43.789 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-23 21:57:43.815 INFO  c.gestion.eventos.api.ApiApplication - Starting ApiApplication using Java 21.0.9 with PID 29104 (/Users/richardgarcia/Documents/proyects/api-springboot/target/classes started by richardgarcia in /Users/richardgarcia/Documents/proyects/api-springboot)
+2026-03-23 21:57:43.816 DEBUG c.gestion.eventos.api.ApiApplication - Running with Spring Boot v3.5.6, Spring v6.2.11
+2026-03-23 21:57:43.816 INFO  c.gestion.eventos.api.ApiApplication - The following 1 profile is active: "dev"
+2026-03-23 21:57:44.283 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-23 21:57:44.331 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 5 JPA repository interfaces.
+2026-03-23 21:57:44.622 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-23 21:57:44.628 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-23 21:57:44.629 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-23 21:57:44.630 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-03-23 21:57:44.665 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-23 21:57:44.666 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 831 ms
+2026-03-23 21:57:44.740 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-23 21:57:44.761 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-03-23 21:57:44.775 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-23 21:57:44.895 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-23 21:57:44.909 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-23 21:57:45.958 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5dce5c03
+2026-03-23 21:57:45.960 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-23 21:57:46.492 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.8
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-23 21:57:46.926 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-23 21:57:49.953 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-23 21:57:50.117 DEBUG c.g.e.a.s.j.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-03-23 21:57:50.176 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-23 21:57:50.489 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2026-03-23 21:57:50.539 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-23 21:57:50.863 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-23 21:57:50.872 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-23 21:57:50.878 INFO  c.gestion.eventos.api.ApiApplication - Started ApiApplication in 7.364 seconds (process running for 7.564)
+2026-03-23 21:57:52.288 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-03-23 21:57:52.289 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-03-23 22:16:23.400 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m57s855ms).
+2026-03-23 22:17:00.971 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@428bef69 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:18:44.562 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@63b68fd4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:18:54.575 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@effa47b (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:19:04.583 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@79256d96 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:19:14.596 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@79950dc4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:19:24.608 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@51b31ead (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:34:58.736 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@18a3e4de (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:35:08.743 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5dce5c03 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:35:18.756 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@56387892 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:35:28.766 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@669922e6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:35:28.768 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m27s790ms).
+2026-03-23 22:51:26.417 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2e90d990 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:51:36.429 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@711e824 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:51:36.431 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m7s663ms).
+2026-03-23 22:51:46.442 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@71a85871 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 22:51:56.452 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@42bb0e18 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:07:31.407 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4208dfc1 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:07:41.418 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@27235ede (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:07:41.420 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m4s989ms).
+2026-03-23 23:07:51.427 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@512159e6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:08:08.311 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4371ccbb (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:23:44.062 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@564b318d (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:23:44.062 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m2s642ms).
+2026-03-23 23:23:54.070 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@28f886af (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:24:11.906 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5f0b9b9e (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:39:47.577 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5a37fbf2 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:39:47.577 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m3s515ms).
+2026-03-23 23:40:01.697 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@11126854 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:40:11.705 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@747a5876 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:40:21.715 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@527d2b17 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:56:01.528 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@763ab652 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:56:11.539 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6e222bf4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:56:24.671 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@32bd1e52 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-23 23:56:24.673 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m2s956ms).
+2026-03-23 23:56:44.609 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2086b70d (This connection has been closed.). Possibly consider using a shorter maxLifetime value.

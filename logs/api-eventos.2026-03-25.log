@@ -1,0 +1,46 @@
+2026-03-25 00:00:42.452 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3725664d (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:00:42.496 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m40s333ms).
+2026-03-25 00:00:52.502 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@52d331d7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:16:36.718 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@581d2e4c (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:17:36.381 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@1e99c430 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:17:36.382 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m53s886ms).
+2026-03-25 00:18:40.957 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2006f846 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:28:20.601 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5d1aba21 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:46:25.839 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@1d1d0c19 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:46:25.840 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m49s458ms).
+2026-03-25 00:47:30.176 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@a0cb494 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 00:48:05.074 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@53eb3a1 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 01:05:16.819 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@16a01849 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 01:05:16.821 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m50s981ms).
+2026-03-25 01:05:51.720 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2626d967 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 01:06:26.594 WARN  com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@742e5897 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-03-25 01:07:26.224 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s403ms).
+2026-03-25 01:24:58.117 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m31s892ms).
+2026-03-25 01:30:23.542 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m25s426ms).
+2026-03-25 01:48:32.764 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m9s222ms).
+2026-03-25 01:50:17.215 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m44s451ms).
+2026-03-25 02:07:02.701 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m45s486ms).
+2026-03-25 02:30:25.296 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m22s595ms).
+2026-03-25 02:32:34.612 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s316ms).
+2026-03-25 03:05:18.197 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m43s585ms).
+2026-03-25 03:07:02.672 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m44s475ms).
+2026-03-25 03:23:46.699 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m44s27ms).
+2026-03-25 03:31:19.041 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m32s342ms).
+2026-03-25 03:49:29.624 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m10s583ms).
+2026-03-25 04:08:46.287 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m16s663ms).
+2026-03-25 04:10:55.753 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s465ms).
+2026-03-25 04:47:56.236 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=37m484ms).
+2026-03-25 04:50:05.561 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s325ms).
+2026-03-25 05:08:46.547 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m40s986ms).
+2026-03-25 05:27:53.405 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m6s858ms).
+2026-03-25 05:30:02.843 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s438ms).
+2026-03-25 05:51:00.478 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m57s635ms).
+2026-03-25 05:53:09.928 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s450ms).
+2026-03-25 06:26:58.198 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m48s270ms).
+2026-03-25 06:28:42.701 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m44s502ms).
+2026-03-25 06:51:31.562 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=22m48s862ms).
+2026-03-25 07:01:11.008 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m39s445ms).
+2026-03-25 07:22:01.581 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m20s518ms).
+2026-03-25 22:11:28.631 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m43s10ms).
+2026-03-25 22:21:31.628 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m2s997ms).
+2026-03-25 23:40:50.551 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50m48s741ms).
